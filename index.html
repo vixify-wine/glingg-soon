@@ -45,6 +45,8 @@ header, footer {
   font-weight: 680;
   letter-spacing: -0.03em;
 }
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand .mark { width: 32px; height: 32px; display: block; }
 .lang { position: relative; }
 .lang-btn {
   display: inline-flex;
@@ -155,7 +157,7 @@ footer { font-size: 14px; color: var(--cream); }
 </head>
 <body>
 <header>
-  <span class="word">Glingg</span>
+  <span class="brand"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#fff"/><circle cx="50" cy="25" r="5.5" fill="#D8232A"/><rect x="47.5" y="27" width="5" height="9" fill="#D8232A"/><path d="M21 66 A29 29 0 0 1 79 66 Z" fill="#D8232A"/><rect x="14" y="68" width="72" height="9" rx="4.5" fill="#D8232A"/></svg><span class="word">Glingg</span></span>
   <div class="lang">
     <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Sprache">
       <span class="lang-flag"></span><span class="lang-cur">DE</span>
@@ -253,6 +255,7 @@ lbtn.querySelector(".lang-flag").innerHTML = flag("de");
 const q = new URLSearchParams(location.search).get("lang");
 if (q && T[q]) setLang(q);
 setTimeout(ring, 500);
+setInterval(ring, 3000);
 </script>
 </body>
 </html>
